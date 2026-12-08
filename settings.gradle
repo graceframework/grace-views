@@ -5,6 +5,7 @@ include(
     "grace-views-core",
     "grace-views-freemarker",
     "grace-views-groovy-templates",
+    "grace-views-handlebars",
     "grace-views-json",
     "grace-views-markup",
     "grace-views-mustache",
