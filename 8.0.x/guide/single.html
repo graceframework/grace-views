@@ -50,9 +50,13 @@ function addJsClass(el) {
                                 
                                 <div class="toc-item" style="margin-left:0"><a href="#groovy"><strong>6</strong><span>Groovy Template</span></a></div>
                                 
-                                <div class="toc-item" style="margin-left:0"><a href="#mustache"><strong>7</strong><span>Mustache</span></a></div>
+                                <div class="toc-item" style="margin-left:0"><a href="#handlebars"><strong>7</strong><span>Handlebars</span></a></div>
                                 
-                                <div class="toc-item" style="margin-left:0"><a href="#thymeleaf"><strong>8</strong><span>Thymeleaf</span></a></div>
+                                <div class="toc-item" style="margin-left:0"><a href="#mustache"><strong>8</strong><span>Mustache</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#pebble"><strong>9</strong><span>Pebble Template</span></a></div>
+                                
+                                <div class="toc-item" style="margin-left:0"><a href="#thymeleaf"><strong>10</strong><span>Thymeleaf</span></a></div>
                                 
                             </div>
                         </div>
@@ -158,21 +162,37 @@ function addJsClass(el) {
                             
                             <div class="toc-item" style="margin-left:10px"><a href="#groovyConfiguration"><strong>6.3</strong><span>Configuration</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:0px"><a href="#mustache"><strong>7</strong><span>Mustache</span></a></div>
+                            <div class="toc-item" style="margin-left:0px"><a href="#handlebars"><strong>7</strong><span>Handlebars</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheIntroduction"><strong>7.1</strong><span>Introduction</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#handlebarsIntroduction"><strong>7.1</strong><span>Introduction</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheInstallation"><strong>7.2</strong><span>Installation</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#handlebarsInstallation"><strong>7.2</strong><span>Installation</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheConfiguration"><strong>7.3</strong><span>Configuration</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#handlebarsConfiguration"><strong>7.3</strong><span>Configuration</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:0px"><a href="#thymeleaf"><strong>8</strong><span>Thymeleaf</span></a></div>
+                            <div class="toc-item" style="margin-left:0px"><a href="#mustache"><strong>8</strong><span>Mustache</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafIntroduction"><strong>8.1</strong><span>Introduction</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheIntroduction"><strong>8.1</strong><span>Introduction</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafInstallation"><strong>8.2</strong><span>Installation</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheInstallation"><strong>8.2</strong><span>Installation</span></a></div>
                             
-                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafConfiguration"><strong>8.3</strong><span>Configuration</span></a></div>
+                            <div class="toc-item" style="margin-left:10px"><a href="#mustacheConfiguration"><strong>8.3</strong><span>Configuration</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#pebble"><strong>9</strong><span>Pebble Template</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#pebbleIntroduction"><strong>9.1</strong><span>Introduction</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#pebbleInstallation"><strong>9.2</strong><span>Installation</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#pebbleConfiguration"><strong>9.3</strong><span>Configuration</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:0px"><a href="#thymeleaf"><strong>10</strong><span>Thymeleaf</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafIntroduction"><strong>10.1</strong><span>Introduction</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafInstallation"><strong>10.2</strong><span>Installation</span></a></div>
+                            
+                            <div class="toc-item" style="margin-left:10px"><a href="#thymeleafConfiguration"><strong>10.3</strong><span>Configuration</span></a></div>
                             
                             <div style="clear:both" ></div>
                         </div>
@@ -4855,7 +4875,87 @@ but you can use it to generate any text-based content. The Spring Framework has 
 </div>
 
 
-<h1 id="mustache"><a class="anchor" href="#mustache"></a>7 Mustache</h1>
+<h1 id="handlebars"><a class="anchor" href="#handlebars"></a>7 Handlebars</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/handlebars.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+
+
+
+<h2 id="handlebarsIntroduction"><a class="anchor" href="#handlebarsIntroduction"></a>7.1 Introduction</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/handlebars/handlebarsIntroduction.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p><a href="https://handlebarsjava.dev">Handlebars.java</a> is a Logic-less and semantic Mustache templates with Java.</p>
+</div>
+<div class="paragraph">
+<p>Handlebars.java is a Java port of handlebars.</p>
+</div>
+<div class="paragraph">
+<p>Handlebars provides the power necessary to let you build semantic templates effectively with no frustration.</p>
+</div>
+<div class="paragraph">
+<p>Mustache templates are compatible with Handlebars, so you can take a Mustache template, import it into Handlebars, and start taking advantage of the extra Handlebars features.</p>
+</div>
+
+
+<h2 id="handlebarsInstallation"><a class="anchor" href="#handlebarsInstallation"></a>7.2 Installation</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/handlebars/handlebarsInstallation.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>Add the <code>grace-views-handlebars</code> dependency to your <code>build.gradle</code>.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="groovy">implementation "org.graceframework.views:grace-views-handlebars:8.0.0-SNAPSHOT"</code></pre>
+</div>
+</div>
+
+
+<h2 id="handlebarsConfiguration"><a class="anchor" href="#handlebarsConfiguration"></a>7.3 Configuration</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/handlebars/handlebarsConfiguration.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>FreeMarker template configuration can be altered with <code>app/conf/application.yml</code>.</p>
+</div>
+<div class="paragraph">
+<p>For example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="yaml"><span class="key">grails</span>:
+    <span class="key">views</span>:
+        <span class="key">handlebars</span>:
+            <span class="key">enabled</span>: <span class="string"><span class="content">true</span></span>
+        <span class="error">...</span></code></pre>
+</div>
+</div>
+
+
+<h1 id="mustache"><a class="anchor" href="#mustache"></a>8 Mustache</h1>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/mustache.adoc"'>
@@ -4867,7 +4967,7 @@ but you can use it to generate any text-based content. The Spring Framework has 
 
 
 
-<h2 id="mustacheIntroduction"><a class="anchor" href="#mustacheIntroduction"></a>7.1 Introduction</h2>
+<h2 id="mustacheIntroduction"><a class="anchor" href="#mustacheIntroduction"></a>8.1 Introduction</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/mustache/mustacheIntroduction.adoc"'>
@@ -4884,7 +4984,7 @@ but you can use it to generate any text-based content. The Spring Framework has 
 </div>
 
 
-<h2 id="mustacheInstallation"><a class="anchor" href="#mustacheInstallation"></a>7.2 Installation</h2>
+<h2 id="mustacheInstallation"><a class="anchor" href="#mustacheInstallation"></a>8.2 Installation</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/mustache/mustacheInstallation.adoc"'>
@@ -4903,7 +5003,7 @@ but you can use it to generate any text-based content. The Spring Framework has 
 </div>
 
 
-<h2 id="mustacheConfiguration"><a class="anchor" href="#mustacheConfiguration"></a>7.3 Configuration</h2>
+<h2 id="mustacheConfiguration"><a class="anchor" href="#mustacheConfiguration"></a>8.3 Configuration</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/mustache/mustacheConfiguration.adoc"'>
@@ -4937,7 +5037,86 @@ but you can use it to generate any text-based content. The Spring Framework has 
 </div>
 
 
-<h1 id="thymeleaf"><a class="anchor" href="#thymeleaf"></a>8 Thymeleaf</h1>
+<h1 id="pebble"><a class="anchor" href="#pebble"></a>9 Pebble Template</h1>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/pebble.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+
+
+
+<h2 id="pebbleIntroduction"><a class="anchor" href="#pebbleIntroduction"></a>9.1 Introduction</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/pebble/pebbleIntroduction.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p><a href="https://pebbletemplates.io">Pebble</a>  is a Java templating engine inspired by Twig and similar to the Python Jinja Template Engine syntax.
+It features templates inheritance and easy-to-read syntax, ships with built-in autoescaping for security, and includes integrated support for internationalization.</p>
+</div>
+
+
+<h2 id="pebbleInstallation"><a class="anchor" href="#pebbleInstallation"></a>9.2 Installation</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/pebble/pebbleInstallation.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>Add the <code>grace-views-pebble</code> dependency to your <code>build.gradle</code>.</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="groovy">implementation "org.graceframework.views:grace-views-pebble:8.0.0-SNAPSHOT"</code></pre>
+</div>
+</div>
+
+
+<h2 id="pebbleConfiguration"><a class="anchor" href="#pebbleConfiguration"></a>9.3 Configuration</h2>
+
+<div class='contribute-btn'>
+    <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/pebble/pebbleConfiguration.adoc"'>
+        <i class='fa fa-pencil-square-o'></i> Improve this doc
+    </button>
+</div>
+
+
+<div class="paragraph">
+<p>Pebble template configuration can be altered with <code>app/conf/application.yml</code>.</p>
+</div>
+<div class="paragraph">
+<p>For example:</p>
+</div>
+<div class="listingblock">
+<div class="content">
+<pre class="CodeRay highlight"><code data-lang="yaml"><span class="key">grails</span>:
+    <span class="key">views</span>:
+        <span class="key">pebble</span>:
+            <span class="key">prefix</span>: <span class="string"><span class="content">/views/</span></span>
+            <span class="key">suffix</span>: <span class="string"><span class="content">.peb</span></span>
+        <span class="error">...</span></code></pre>
+</div>
+</div>
+<div class="paragraph">
+<p>There are a number of <code>pebble.</code> properties that can be set if you want to customize the Pebble template engine.</p>
+</div>
+<div class="paragraph">
+<p>See the <a href="https://pebbletemplates.io/wiki/guide/spring-boot-integration/">Spring Boot Integration</a> guide.</p>
+</div>
+
+
+<h1 id="thymeleaf"><a class="anchor" href="#thymeleaf"></a>10 Thymeleaf</h1>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/thymeleaf.adoc"'>
@@ -4949,7 +5128,7 @@ but you can use it to generate any text-based content. The Spring Framework has 
 
 
 
-<h2 id="thymeleafIntroduction"><a class="anchor" href="#thymeleafIntroduction"></a>8.1 Introduction</h2>
+<h2 id="thymeleafIntroduction"><a class="anchor" href="#thymeleafIntroduction"></a>10.1 Introduction</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/thymeleaf/thymeleafIntroduction.adoc"'>
@@ -4968,7 +5147,7 @@ If you want to replace JSPs, Thymeleaf offers one of the most extensive sets of 
 </div>
 
 
-<h2 id="thymeleafInstallation"><a class="anchor" href="#thymeleafInstallation"></a>8.2 Installation</h2>
+<h2 id="thymeleafInstallation"><a class="anchor" href="#thymeleafInstallation"></a>10.2 Installation</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/thymeleaf/thymeleafInstallation.adoc"'>
@@ -4987,7 +5166,7 @@ If you want to replace JSPs, Thymeleaf offers one of the most extensive sets of 
 </div>
 
 
-<h2 id="thymeleafConfiguration"><a class="anchor" href="#thymeleafConfiguration"></a>8.3 Configuration</h2>
+<h2 id="thymeleafConfiguration"><a class="anchor" href="#thymeleafConfiguration"></a>10.3 Configuration</h2>
 
 <div class='contribute-btn'>
     <button type='button' class='btn btn-default' onclick='window.location.href="https://github.com/graceframework/grace-views/edit/8.0.x/docs/src/docs/guide/thymeleaf/thymeleafConfiguration.adoc"'>

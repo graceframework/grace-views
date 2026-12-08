@@ -147,6 +147,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/compiler/ViewsTransform.html#APPLIED" title="Field in ViewsTransform">APPLIED</a></span> - Field in <a href="grails/views/compiler/ViewsTransform.html">ViewsTransform</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#applyToMvcViewResolver(java.lang.Object)" title="Method in HandlebarsProperties">applyToMvcViewResolver(java.lang.Object)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/http/DelegatingParameters.html#asBoolean()" title="Method in DelegatingParameters">asBoolean()</a></span> - Method in <a href="grails/views/mvc/http/DelegatingParameters.html">DelegatingParameters</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/internal/EmptyParameters.html#asBoolean()" title="Method in EmptyParameters">asBoolean()</a></span> - Method in <a href="grails/views/api/internal/EmptyParameters.html">EmptyParameters</a>
@@ -354,11 +356,23 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html#DEFAULT_GORM_EXCLUDES" title="Field in DefaultJsonViewHelper">DEFAULT_GORM_EXCLUDES</a></span> - Field in <a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html">DefaultJsonViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#DEFAULT_PREFIX" title="Field in HandlebarsProperties">DEFAULT_PREFIX</a></span> - Field in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/mustache/MustacheViewResolverPostProcessor.html#DEFAULT_PREFIX" title="Field in MustacheViewResolverPostProcessor">DEFAULT_PREFIX</a></span> - Field in <a href="org/grails/views/mustache/MustacheViewResolverPostProcessor.html">MustacheViewResolverPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebblePropertiesBeanPostProcessor.html#DEFAULT_PREFIX" title="Field in PebblePropertiesBeanPostProcessor">DEFAULT_PREFIX</a></span> - Field in <a href="org/grails/views/pebble/PebblePropertiesBeanPostProcessor.html">PebblePropertiesBeanPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html#DEFAULT_PREFIX" title="Field in PebbleViewAutoConfiguration">DEFAULT_PREFIX</a></span> - Field in <a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html">PebbleViewAutoConfiguration</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/thymeleaf/SpringResourceTemplateResolverBeanPostProcessor.html#DEFAULT_PREFIX" title="Field in SpringResourceTemplateResolverBeanPostProcessor">DEFAULT_PREFIX</a></span> - Field in <a href="org/grails/views/thymeleaf/SpringResourceTemplateResolverBeanPostProcessor.html">SpringResourceTemplateResolverBeanPostProcessor</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#DEFAULT_REQUEST_CONTEXT_ATTRIBUTE" title="Field in HandlebarsProperties">DEFAULT_REQUEST_CONTEXT_ATTRIBUTE</a></span> - Field in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/groovy/GroovyTemplatePropertiesBeanPostProcessor.html#DEFAULT_RESOURCE_LOADER_PATH" title="Field in GroovyTemplatePropertiesBeanPostProcessor">DEFAULT_RESOURCE_LOADER_PATH</a></span> - Field in <a href="org/grails/views/groovy/GroovyTemplatePropertiesBeanPostProcessor.html">GroovyTemplatePropertiesBeanPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#DEFAULT_RESOURCE_LOADER_PATH" title="Field in HandlebarsProperties">DEFAULT_RESOURCE_LOADER_PATH</a></span> - Field in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#DEFAULT_SUFFIX" title="Field in HandlebarsProperties">DEFAULT_SUFFIX</a></span> - Field in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/freemarker/FreeMarkerPropertiesBeanPostProcessor.html#DEFAULT_TEMPLATE_LOADER_PATH" title="Field in FreeMarkerPropertiesBeanPostProcessor">DEFAULT_TEMPLATE_LOADER_PATH</a></span> - Field in <a href="org/grails/views/freemarker/FreeMarkerPropertiesBeanPostProcessor.html">FreeMarkerPropertiesBeanPostProcessor</a>
 </dt><dd> <div class="block"></div></dd>
@@ -607,7 +621,13 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/http/Request.html#getCharacterEncoding()" title="Method in Request">getCharacterEncoding()</a></span> - Method in <a href="grails/views/api/http/Request.html">Request</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>The request character encoding</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getCharset()" title="Method in HandlebarsProperties">getCharset()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getCharsetName()" title="Method in HandlebarsProperties">getCharsetName()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ResolvableGroovyTemplateEngine.html#getCompilerConfiguration()" title="Method in ResolvableGroovyTemplateEngine">getCompilerConfiguration()</a></span> - Method in <a href="grails/views/ResolvableGroovyTemplateEngine.html">ResolvableGroovyTemplateEngine</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getContentType()" title="Method in HandlebarsProperties">getContentType()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/http/Request.html#getContentType()" title="Method in Request">getContentType()</a></span> - Method in <a href="grails/views/api/http/Request.html">Request</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>The request content type</DD></DL></div></dd>
@@ -673,6 +693,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/GrailsView.html#getLinkGenerator()" title="Method in GrailsView">getLinkGenerator()</a></span> - Method in <a href="grails/views/api/GrailsView.html">GrailsView</a>
 </dt><dd> <div class="block">The link generator</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html#getLoaderPath()" title="Method in HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties">getLoaderPath()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html">HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/GrailsView.html#getMappingContext()" title="Method in GrailsView">getMappingContext()</a></span> - Method in <a href="grails/views/api/GrailsView.html">GrailsView</a>
 </dt><dd> <div class="block">The GORM mapping context</div></dd>
 <dt><span class="strong"><a href="grails/views/json/test/JsonViewUnitTest.html#getMappingContext()" title="Method in JsonViewUnitTest">getMappingContext()</a></span> - Method in <a href="grails/views/json/test/JsonViewUnitTest.html">JsonViewUnitTest</a>
@@ -705,6 +727,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/WritableScriptTemplate.html#getParentPath()" title="Method in WritableScriptTemplate">getParentPath()</a></span> - Method in <a href="grails/views/WritableScriptTemplate.html">WritableScriptTemplate</a>
 </dt><dd> <div class="block">The path to the parent directory that containers the template</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getPrefix()" title="Method in HandlebarsProperties">getPrefix()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html#getPrevOffset(java.lang.Integer, java.lang.Integer)" title="Method in DefaultJsonViewHelper">getPrevOffset(java.lang.Integer, java.lang.Integer)</a></span> - Method in <a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html">DefaultJsonViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/internal/EmptyParameters.html#getProperty(java.lang.String)" title="Method in EmptyParameters">getProperty(java.lang.String)</a></span> - Method in <a href="grails/views/api/internal/EmptyParameters.html">EmptyParameters</a>
@@ -716,6 +740,12 @@ if (location.href.indexOf('is-external=true') == -1) {
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/DefaultJsonApiViewHelper.html#getRelationships(org.grails.datastore.mapping.model.PersistentEntity)" title="Method in DefaultJsonApiViewHelper">getRelationships(org.grails.datastore.mapping.model.PersistentEntity)</a></span> - Method in <a href="org/grails/views/json/api/internal/DefaultJsonApiViewHelper.html">DefaultJsonApiViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html#getRenderNulls(java.util.Map)" title="Method in DefaultJsonViewHelper">getRenderNulls(java.util.Map)</a></span> - Method in <a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html">DefaultJsonViewHelper</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getRequestContextAttribute()" title="Method in HandlebarsProperties">getRequestContextAttribute()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getResourceLoaderPath()" title="Method in HandlebarsProperties">getResourceLoaderPath()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html#getResourceLoaderPath()" title="Method in HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties">getResourceLoaderPath()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html">HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/internal/DefaultGrailsViewHelper.html#getServerBaseURL()" title="Method in DefaultGrailsViewHelper">getServerBaseURL()</a></span> - Method in <a href="grails/views/api/internal/DefaultGrailsViewHelper.html">DefaultGrailsViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
@@ -729,6 +759,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>The static imports to automatically import</DD></DL></div></dd>
 <dt><span class="strong"><a href="grails/views/utils/ViewUtils.html#getStringListFromMap(java.lang.String, java.util.Map, List<String>)" title="Method in ViewUtils">getStringListFromMap(java.lang.String, java.util.Map, List&lt;String&gt;)</a></span> - Method in <a href="grails/views/utils/ViewUtils.html">ViewUtils</a>
 </dt><dd> <div class="block">Obtains a list of strings from the map for the given key</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getSuffix()" title="Method in HandlebarsProperties">getSuffix()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/api/GrailsView.html#getTemplateEngine()" title="Method in GrailsView">getTemplateEngine()</a></span> - Method in <a href="grails/views/api/GrailsView.html">GrailsView</a>
 </dt><dd> <div class="block">The template engine</div></dd>
 <dt><span class="strong"><a href="grails/views/json/test/JsonViewUnitTest.html#getTemplateEngine()" title="Method in JsonViewUnitTest">getTemplateEngine()</a></span> - Method in <a href="grails/views/json/test/JsonViewUnitTest.html">JsonViewUnitTest</a>
@@ -745,6 +777,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewConfiguration.html#getViewModuleName()" title="Method in ViewConfiguration">getViewModuleName()</a></span> - Method in <a href="grails/views/ViewConfiguration.html">ViewConfiguration</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>The name of the views module (example json or markup)</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#getViewNames()" title="Method in HandlebarsProperties">getViewNames()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/GrailsJsonViewHelper.html" title="Interface in org.grails.views.json.api">GrailsJsonViewHelper</a></span> - Interface in <a href="./org/grails/views/json/api/package-summary.html">org.grails.views.json.api</a>
 </dt><dd><div class="block">Additional methods specific to JSON views</div></dd>
 <dt><span class="strong"><a href="grails/views/api/GrailsView.html" title="Trait in grails.views.api">GrailsView</a></span> - Trait in <a href="./grails/views/api/package-summary.html">grails.views.api</a>
@@ -778,6 +812,20 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/HalViewHelper.html" title="Interface in org.grails.views.json.api">HalViewHelper</a></span> - Interface in <a href="./org/grails/views/json/api/package-summary.html">org.grails.views.json.api</a>
 </dt><dd><div class="block"> <DL><DT><B>Authors:</B></DT><DD>Graeme Rocher</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html#handlebars(com.github.jknack.handlebars.io.TemplateLoader)" title="Method in HandlebarsAutoConfiguration">handlebars(com.github.jknack.handlebars.io.TemplateLoader)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html">HandlebarsAutoConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html" title="Class in org.grails.views.handlebars">HandlebarsAutoConfiguration</a></span> - Class in <a href="./org/grails/views/handlebars/package-summary.html">org.grails.views.handlebars</a>
+</dt><dd><div class="block">EnableAutoConfiguration for Handlebars.</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html" title="Class in org.grails.views.handlebars">HandlebarsProperties</a></span> - Class in <a href="./org/grails/views/handlebars/package-summary.html">org.grails.views.handlebars</a>
+</dt><dd><div class="block">Properties for Handlebars.</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.html" title="Class in org.grails.views.handlebars">HandlebarsTemplateAvailabilityProvider</a></span> - Class in <a href="./org/grails/views/handlebars/package-summary.html">org.grails.views.handlebars</a>
+</dt><dd><div class="block">TemplateAvailabilityProvider that provides availability information for Handlebars templates.</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html" title="Class in org.grails.views.handlebars.HandlebarsTemplateAvailabilityProvider">HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties</a></span> - Class in <a href="./org/grails/views/handlebars/package-summary.html">org.grails.views.handlebars</a>
+</dt><dd><div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.html#HandlebarsTemplateAvailabilityProvider()" title="Constructor in HandlebarsTemplateAvailabilityProvider">HandlebarsTemplateAvailabilityProvider()</a></span> - Constructor in <a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.html">HandlebarsTemplateAvailabilityProvider</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html#handlebarsViewResolver(com.github.jknack.handlebars.Handlebars, org.grails.views.handlebars.HandlebarsProperties)" title="Method in HandlebarsAutoConfiguration">handlebarsViewResolver(com.github.jknack.handlebars.Handlebars, org.grails.views.handlebars.HandlebarsProperties)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html">HandlebarsAutoConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/converters/InstantJsonConverter.html#handles(Class<?>)" title="Method in InstantJsonConverter">handles(Class&lt;?&gt;)</a></span> - Method in <a href="org/grails/views/json/converters/InstantJsonConverter.html">InstantJsonConverter</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/converters/LocalDateJsonConverter.html#handles(Class<?>)" title="Method in LocalDateJsonConverter">handles(Class&lt;?&gt;)</a></span> - Method in <a href="org/grails/views/json/converters/LocalDateJsonConverter.html">LocalDateJsonConverter</a>
@@ -889,14 +937,24 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/TemplateRenderer.html#invokeMethod(java.lang.String, java.lang.Object)" title="Method in TemplateRenderer">invokeMethod(java.lang.String, java.lang.Object)</a></span> - Method in <a href="org/grails/views/json/api/internal/TemplateRenderer.html">TemplateRenderer</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isAllowRequestOverride()" title="Method in HandlebarsProperties">isAllowRequestOverride()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewConfiguration.html#isAllowResourceExpansion()" title="Method in ViewConfiguration">isAllowResourceExpansion()</a></span> - Method in <a href="grails/views/ViewConfiguration.html">ViewConfiguration</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Whether to allow resource expansion</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isAllowSessionOverride()" title="Method in HandlebarsProperties">isAllowSessionOverride()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isBindI18nToMessageSource()" title="Method in HandlebarsProperties">isBindI18nToMessageSource()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isCache()" title="Method in HandlebarsProperties">isCache()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewConfiguration.html#isCache()" title="Method in MarkupViewConfiguration">isCache()</a></span> - Method in <a href="org/grails/views/markup/MarkupViewConfiguration.html">MarkupViewConfiguration</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewConfiguration.html#isCache()" title="Method in ViewConfiguration">isCache()</a></span> - Method in <a href="grails/views/ViewConfiguration.html">ViewConfiguration</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Whether to cache</DD></DL></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewConfiguration.html#isCompileStatic()" title="Method in ViewConfiguration">isCompileStatic()</a></span> - Method in <a href="grails/views/ViewConfiguration.html">ViewConfiguration</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Should compile statically</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isDeletePartialAfterMerge()" title="Method in HandlebarsProperties">isDeletePartialAfterMerge()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewsEnvironment.html#isDevelopmentMode()" title="Method in ViewsEnvironment">isDevelopmentMode()</a></span> - Method in <a href="grails/views/ViewsEnvironment.html">ViewsEnvironment</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Whether development mode is enabled</DD></DL></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/http/DelegatingParameters.html#isEmpty()" title="Method in DelegatingParameters">isEmpty()</a></span> - Method in <a href="grails/views/mvc/http/DelegatingParameters.html">DelegatingParameters</a>
@@ -907,6 +965,14 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Whether there are any parameters</DD></DL></div></dd>
 <dt><span class="strong"><a href="grails/views/ViewConfiguration.html#isEnableReloading()" title="Method in ViewConfiguration">isEnableReloading()</a></span> - Method in <a href="grails/views/ViewConfiguration.html">ViewConfiguration</a>
 </dt><dd> <div class="block"> <DL><DT><B>Returns:</B></DT><DD>Whether reloading is enabled</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isExposeRequestAttributes()" title="Method in HandlebarsProperties">isExposeRequestAttributes()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isExposeSessionAttributes()" title="Method in HandlebarsProperties">isExposeSessionAttributes()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isExposeSpringMacroHelpers()" title="Method in HandlebarsProperties">isExposeSpringMacroHelpers()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isFailOnMissingFile()" title="Method in HandlebarsProperties">isFailOnMissingFile()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/compiler/BuilderTypeCheckingExtension.html#isMethodDynamic(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)" title="Method in BuilderTypeCheckingExtension">isMethodDynamic(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)</a></span> - Method in <a href="grails/views/compiler/BuilderTypeCheckingExtension.html">BuilderTypeCheckingExtension</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/compiler/JsonTemplateTypeCheckingExtension.html#isMethodDynamic(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)" title="Method in JsonTemplateTypeCheckingExtension">isMethodDynamic(java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object, java.lang.Object)</a></span> - Method in <a href="org/grails/views/json/compiler/JsonTemplateTypeCheckingExtension.html">JsonTemplateTypeCheckingExtension</a>
@@ -916,6 +982,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 <dt><span class="strong"><a href="grails/views/compiler/BuilderTypeCheckingExtension.html#isPropertyDynamic(org.codehaus.groovy.ast.expr.PropertyExpression)" title="Method in BuilderTypeCheckingExtension">isPropertyDynamic(org.codehaus.groovy.ast.expr.PropertyExpression)</a></span> - Method in <a href="grails/views/compiler/BuilderTypeCheckingExtension.html">BuilderTypeCheckingExtension</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/compiler/JsonTemplateTypeCheckingExtension.html#isPropertyDynamic(org.codehaus.groovy.ast.expr.PropertyExpression)" title="Method in JsonTemplateTypeCheckingExtension">isPropertyDynamic(org.codehaus.groovy.ast.expr.PropertyExpression)</a></span> - Method in <a href="org/grails/views/json/compiler/JsonTemplateTypeCheckingExtension.html">JsonTemplateTypeCheckingExtension</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#isRegisterMessageHelper()" title="Method in HandlebarsProperties">isRegisterMessageHelper()</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html#isSimpleType(java.lang.Class, java.lang.Object)" title="Method in DefaultJsonViewHelper">isSimpleType(java.lang.Class, java.lang.Object)</a></span> - Method in <a href="org/grails/views/json/api/internal/DefaultJsonViewHelper.html">DefaultJsonViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
@@ -1383,6 +1451,18 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block">The parent model, if any</div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/JsonView.html#parentTemplate" title="Property in JsonView">parentTemplate</a></span> - Property in <a href="org/grails/views/json/api/JsonView.html">JsonView</a>
 </dt><dd> <div class="block">The parent template if any</div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html#pebbleLoader(io.pebbletemplates.boot.autoconfigure.PebbleProperties)" title="Method in PebbleViewAutoConfiguration">pebbleLoader(io.pebbletemplates.boot.autoconfigure.PebbleProperties)</a></span> - Method in <a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html">PebbleViewAutoConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebblePropertiesBeanPostProcessor.html" title="Class in org.grails.views.pebble">PebblePropertiesBeanPostProcessor</a></span> - Class in <a href="./org/grails/views/pebble/package-summary.html">org.grails.views.pebble</a>
+</dt><dd><div class="block">BeanPostProcessor to configure PebbleProperties</div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html#pebblePropertiesBeanPostProcessor()" title="Method in PebbleViewAutoConfiguration">pebblePropertiesBeanPostProcessor()</a></span> - Method in <a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html">PebbleViewAutoConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html" title="Class in org.grails.views.pebble">PebbleViewAutoConfiguration</a></span> - Class in <a href="./org/grails/views/pebble/package-summary.html">org.grails.views.pebble</a>
+</dt><dd><div class="block">EnableAutoConfiguration for Pebble</div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewResolverPostProcessor.html" title="Class in org.grails.views.pebble">PebbleViewResolverPostProcessor</a></span> - Class in <a href="./org/grails/views/pebble/package-summary.html">org.grails.views.pebble</a>
+</dt><dd><div class="block">BeanPostProcessor to configure PebbleViewResolver</div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html#pebbleViewResolverPostProcessor()" title="Method in PebbleViewAutoConfiguration">pebbleViewResolverPostProcessor()</a></span> - Method in <a href="org/grails/views/pebble/PebbleViewAutoConfiguration.html">PebbleViewAutoConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/converters/PeriodJsonConverter.html" title="Class in org.grails.views.json.converters">PeriodJsonConverter</a></span> - Class in <a href="./org/grails/views/json/converters/package-summary.html">org.grails.views.json.converters</a>
 </dt><dd><div class="block">A class to render a java.time.Period as json</div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/converters/PeriodJsonConverter.html#PeriodJsonConverter()" title="Constructor in PeriodJsonConverter">PeriodJsonConverter()</a></span> - Constructor in <a href="org/grails/views/json/converters/PeriodJsonConverter.html">PeriodJsonConverter</a>
@@ -1402,6 +1482,10 @@ if (location.href.indexOf('is-external=true') == -1) {
 <dt><span class="strong"><a href="org/grails/views/mustache/MustachePropertiesBeanPostProcessor.html#postProcessAfterInitialization(java.lang.Object, java.lang.String)" title="Method in MustachePropertiesBeanPostProcessor">postProcessAfterInitialization(java.lang.Object, java.lang.String)</a></span> - Method in <a href="org/grails/views/mustache/MustachePropertiesBeanPostProcessor.html">MustachePropertiesBeanPostProcessor</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/mustache/MustacheViewResolverPostProcessor.html#postProcessAfterInitialization(java.lang.Object, java.lang.String)" title="Method in MustacheViewResolverPostProcessor">postProcessAfterInitialization(java.lang.Object, java.lang.String)</a></span> - Method in <a href="org/grails/views/mustache/MustacheViewResolverPostProcessor.html">MustacheViewResolverPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebblePropertiesBeanPostProcessor.html#postProcessAfterInitialization(java.lang.Object, java.lang.String)" title="Method in PebblePropertiesBeanPostProcessor">postProcessAfterInitialization(java.lang.Object, java.lang.String)</a></span> - Method in <a href="org/grails/views/pebble/PebblePropertiesBeanPostProcessor.html">PebblePropertiesBeanPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewResolverPostProcessor.html#postProcessAfterInitialization(java.lang.Object, java.lang.String)" title="Method in PebbleViewResolverPostProcessor">postProcessAfterInitialization(java.lang.Object, java.lang.String)</a></span> - Method in <a href="org/grails/views/pebble/PebbleViewResolverPostProcessor.html">PebbleViewResolverPostProcessor</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/thymeleaf/SpringResourceTemplateResolverBeanPostProcessor.html#postProcessAfterInitialization(java.lang.Object, java.lang.String)" title="Method in SpringResourceTemplateResolverBeanPostProcessor">postProcessAfterInitialization(java.lang.Object, java.lang.String)</a></span> - Method in <a href="org/grails/views/thymeleaf/SpringResourceTemplateResolverBeanPostProcessor.html">SpringResourceTemplateResolverBeanPostProcessor</a>
 </dt><dd> <div class="block"></div></dd>
@@ -1586,13 +1670,27 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/test/TestRequestConfigurer.html#setActionName(java.lang.String)" title="Method in TestRequestConfigurer">setActionName(java.lang.String)</a></span> - Method in <a href="org/grails/views/markup/test/TestRequestConfigurer.html">TestRequestConfigurer</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setAllowRequestOverride(boolean)" title="Method in HandlebarsProperties">setAllowRequestOverride(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setAllowSessionOverride(boolean)" title="Method in HandlebarsProperties">setAllowSessionOverride(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/pebble/PebbleViewResolverPostProcessor.html#setBeanFactory(org.springframework.beans.factory.BeanFactory)" title="Method in PebbleViewResolverPostProcessor">setBeanFactory(org.springframework.beans.factory.BeanFactory)</a></span> - Method in <a href="org/grails/views/pebble/PebbleViewResolverPostProcessor.html">PebbleViewResolverPostProcessor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setBindI18nToMessageSource(boolean)" title="Method in HandlebarsProperties">setBindI18nToMessageSource(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewTemplate.html#setBinding(groovy.lang.Binding)" title="Method in MarkupViewTemplate">setBinding(groovy.lang.Binding)</a></span> - Method in <a href="org/grails/views/markup/MarkupViewTemplate.html">MarkupViewTemplate</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/WritableScript.html#setBinding(groovy.lang.Binding)" title="Method in WritableScript">setBinding(groovy.lang.Binding)</a></span> - Method in <a href="grails/views/WritableScript.html">WritableScript</a>
 </dt><dd> <div class="block">Sets the binding</div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setCache(boolean)" title="Method in HandlebarsProperties">setCache(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewConfiguration.html#setCache(boolean)" title="Method in MarkupViewConfiguration">setCache(boolean)</a></span> - Method in <a href="org/grails/views/markup/MarkupViewConfiguration.html">MarkupViewConfiguration</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setCharset(java.nio.charset.Charset)" title="Method in HandlebarsProperties">setCharset(java.nio.charset.Charset)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/test/TestRequestConfigurer.html#setConfig(grails.config.Config)" title="Method in TestRequestConfigurer">setConfig(grails.config.Config)</a></span> - Method in <a href="org/grails/views/markup/test/TestRequestConfigurer.html">TestRequestConfigurer</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setContentType(org.springframework.util.MimeType)" title="Method in HandlebarsProperties">setContentType(org.springframework.util.MimeType)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/test/TestRequestConfigurer.html#setControllerName(java.lang.String)" title="Method in TestRequestConfigurer">setControllerName(java.lang.String)</a></span> - Method in <a href="org/grails/views/markup/test/TestRequestConfigurer.html">TestRequestConfigurer</a>
 </dt><dd> <div class="block"></div></dd>
@@ -1602,7 +1700,17 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/HalViewHelper.html#setDelegate(groovy.json.StreamingJsonBuilder$StreamingJsonDelegate)" title="Method in HalViewHelper">setDelegate(groovy.json.StreamingJsonBuilder$StreamingJsonDelegate)</a></span> - Method in <a href="org/grails/views/json/api/HalViewHelper.html">HalViewHelper</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setDeletePartialAfterMerge(boolean)" title="Method in HandlebarsProperties">setDeletePartialAfterMerge(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewConfiguration.html#setEncoding(java.lang.String)" title="Method in MarkupViewConfiguration">setEncoding(java.lang.String)</a></span> - Method in <a href="org/grails/views/markup/MarkupViewConfiguration.html">MarkupViewConfiguration</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setExposeRequestAttributes(boolean)" title="Method in HandlebarsProperties">setExposeRequestAttributes(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setExposeSessionAttributes(boolean)" title="Method in HandlebarsProperties">setExposeSessionAttributes(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setExposeSpringMacroHelpers(boolean)" title="Method in HandlebarsProperties">setExposeSpringMacroHelpers(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setFailOnMissingFile(boolean)" title="Method in HandlebarsProperties">setFailOnMissingFile(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/json/api/JsonWritable.html#setFirst(boolean)" title="Method in JsonWritable">setFirst(boolean)</a></span> - Method in <a href="org/grails/views/json/api/JsonWritable.html">JsonWritable</a>
 </dt><dd> <div class="block"></div></dd>
@@ -1632,12 +1740,24 @@ if (location.href.indexOf('is-external=true') == -1) {
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/resolve/PluginAwareTemplateResolver.html#setPluginManager(grails.plugins.GrailsPluginManager)" title="Method in PluginAwareTemplateResolver">setPluginManager(grails.plugins.GrailsPluginManager)</a></span> - Method in <a href="grails/views/resolve/PluginAwareTemplateResolver.html">PluginAwareTemplateResolver</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setPrefix(java.lang.String)" title="Method in HandlebarsProperties">setPrefix(java.lang.String)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewConfiguration.html#setPrettyPrint(boolean)" title="Method in MarkupViewConfiguration">setPrettyPrint(boolean)</a></span> - Method in <a href="org/grails/views/markup/MarkupViewConfiguration.html">MarkupViewConfiguration</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/ResolvableGroovyTemplateEngine.html#setProxyHandler(grails.core.support.proxy.ProxyHandler)" title="Method in ResolvableGroovyTemplateEngine">setProxyHandler(grails.core.support.proxy.ProxyHandler)</a></span> - Method in <a href="grails/views/ResolvableGroovyTemplateEngine.html">ResolvableGroovyTemplateEngine</a>
 </dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setRegisterMessageHelper(boolean)" title="Method in HandlebarsProperties">setRegisterMessageHelper(boolean)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setRequestContextAttribute(java.lang.String)" title="Method in HandlebarsProperties">setRequestContextAttribute(java.lang.String)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setResourceLoaderPath(java.lang.String)" title="Method in HandlebarsProperties">setResourceLoaderPath(java.lang.String)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html#setResourceLoaderPath(List<String>)" title="Method in HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties">setResourceLoaderPath(List&lt;String&gt;)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties.html">HandlebarsTemplateAvailabilityProvider.HandlebarsTemplateAvailabilityProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/WritableScript.html#setSourceFile(java.io.File)" title="Method in WritableScript">setSourceFile(java.io.File)</a></span> - Method in <a href="grails/views/WritableScript.html">WritableScript</a>
 </dt><dd> <div class="block"> <DL><DT><B>Parameters:</B></DT><DD><code>file</code> -  Sets the source file</DD></DL></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setSuffix(java.lang.String)" title="Method in HandlebarsProperties">setSuffix(java.lang.String)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
+</dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/GenericGroovyTemplateView.html#setTemplateEngine(grails.views.ResolvableGroovyTemplateEngine)" title="Method in GenericGroovyTemplateView">setTemplateEngine(grails.views.ResolvableGroovyTemplateEngine)</a></span> - Method in <a href="grails/views/mvc/GenericGroovyTemplateView.html">GenericGroovyTemplateView</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/SmartViewResolver.html#setTemplateResolver(grails.views.TemplateResolver)" title="Method in SmartViewResolver">setTemplateResolver(grails.views.TemplateResolver)</a></span> - Method in <a href="grails/views/mvc/SmartViewResolver.html">SmartViewResolver</a>
@@ -1645,6 +1765,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 <dt><span class="strong"><a href="grails/views/json/test/spock/JsonViewSetupSpecInterceptor.html#setup(grails.views.json.test.JsonViewUnitTest)" title="Method in JsonViewSetupSpecInterceptor">setup(grails.views.json.test.JsonViewUnitTest)</a></span> - Method in <a href="grails/views/json/test/spock/JsonViewSetupSpecInterceptor.html">JsonViewSetupSpecInterceptor</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/markup/test/spock/MarkupViewSetupSpecInterceptor.html#setup(grails.views.markup.test.MarkupViewUnitTest)" title="Method in MarkupViewSetupSpecInterceptor">setup(grails.views.markup.test.MarkupViewUnitTest)</a></span> - Method in <a href="grails/views/markup/test/spock/MarkupViewSetupSpecInterceptor.html">MarkupViewSetupSpecInterceptor</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsProperties.html#setViewNames(java.lang.String)" title="Method in HandlebarsProperties">setViewNames(java.lang.String)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsProperties.html">HandlebarsProperties</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/http/DelegatingParameters.html#short(java.lang.String, java.lang.Integer)" title="Method in DelegatingParameters">short(java.lang.String, java.lang.Integer)</a></span> - Method in <a href="grails/views/mvc/http/DelegatingParameters.html">DelegatingParameters</a>
 </dt><dd> <div class="block"></div></dd>
@@ -1732,6 +1854,8 @@ if (location.href.indexOf('is-external=true') == -1) {
 <dt><span class="strong"><a href="org/grails/views/markup/MarkupViewWritableScriptTemplate.html#templateEngine" title="Property in MarkupViewWritableScriptTemplate">templateEngine</a></span> - Property in <a href="org/grails/views/markup/MarkupViewWritableScriptTemplate.html">MarkupViewWritableScriptTemplate</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/SmartViewResolver.html#templateEngine" title="Property in SmartViewResolver">templateEngine</a></span> - Property in <a href="grails/views/mvc/SmartViewResolver.html">SmartViewResolver</a>
+</dt><dd> <div class="block"></div></dd>
+<dt><span class="strong"><a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html#templateLoader(org.grails.views.handlebars.HandlebarsProperties)" title="Method in HandlebarsAutoConfiguration">templateLoader(org.grails.views.handlebars.HandlebarsProperties)</a></span> - Method in <a href="org/grails/views/handlebars/HandlebarsAutoConfiguration.html">HandlebarsAutoConfiguration</a>
 </dt><dd> <div class="block"></div></dd>
 <dt><span class="strong"><a href="grails/views/mvc/renderer/DefaultViewRenderer.html#templateNameForClass(Class<?>)" title="Method in DefaultViewRenderer">templateNameForClass(Class&lt;?&gt;)</a></span> - Method in <a href="grails/views/mvc/renderer/DefaultViewRenderer.html">DefaultViewRenderer</a>
 </dt><dd> <div class="block"></div></dd>
