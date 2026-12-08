@@ -39,6 +39,11 @@ groovy:
   groovyIntroduction: Introduction
   groovyInstallation: Installation
   groovyConfiguration: Configuration
+handlebars:
+  title: Handlebars
+  handlebarsIntroduction: Introduction
+  handlebarsInstallation: Installation
+  handlebarsConfiguration: Configuration
 mustache:
   title: Mustache
   mustacheIntroduction: Introduction
