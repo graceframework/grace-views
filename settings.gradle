@@ -9,6 +9,7 @@ include(
     "grace-views-json",
     "grace-views-markup",
     "grace-views-mustache",
+    "grace-views-pebble",
     "grace-views-templates",
     "grace-views-test",
     "grace-views-thymeleaf"
