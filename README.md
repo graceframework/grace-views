@@ -22,6 +22,10 @@ Spring Boot includes auto-configuration support for the following [templating en
 
 * [Groovy Markup](https://groovy-lang.org/templating.html#_the_markuptemplateengine)
 
+* [Handlebars](https://handlebarsjava.dev)
+
+* [Pebble Templates](https://pebbletemplates.io)
+
 * [Thymeleaf](https://www.thymeleaf.org/)
 
 * [Mustache](https://mustache.github.io/)
