@@ -1,0 +1,18 @@
+= Configuration
+
+Pebble template configuration can be altered with `app/conf/application.yml`.
+
+For example:
+
+[source,yaml]
+grails:
+    views:
+        pebble:
+            prefix: /views/
+            suffix: .peb
+        ...
+
+
+There are a number of `pebble.` properties that can be set if you want to customize the Pebble template engine.
+
+See the link:https://pebbletemplates.io/wiki/guide/spring-boot-integration/[Spring Boot Integration] guide.

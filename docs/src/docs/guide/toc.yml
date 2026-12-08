@@ -49,6 +49,11 @@ mustache:
   mustacheIntroduction: Introduction
   mustacheInstallation: Installation
   mustacheConfiguration: Configuration
+pebble:
+  title: Pebble Template
+  pebbleIntroduction: Introduction
+  pebbleInstallation: Installation
+  pebbleConfiguration: Configuration
 thymeleaf:
   title: Thymeleaf
   thymeleafIntroduction: Introduction
