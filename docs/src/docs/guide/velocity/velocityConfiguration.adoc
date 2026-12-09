@@ -1,0 +1,13 @@
+= Configuration
+
+Velocity template configuration can be altered with `app/conf/application.yml`.
+
+For example:
+
+[source,yaml]
+grails:
+    views:
+        velocity:
+            enabled: true
+        ...
+

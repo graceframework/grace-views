@@ -48,3 +48,8 @@ thymeleaf:
   thymeleafIntroduction: Introduction
   thymeleafInstallation: Installation
   thymeleafConfiguration: Configuration
+velocity:
+  title: Velocity
+  velocityIntroduction: Introduction
+  velocityInstallation: Installation
+  velocityConfiguration: Configuration
