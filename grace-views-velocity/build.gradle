@@ -1,9 +1,10 @@
 dependencies {
     api "org.graceframework:grace-bootstrap"
     api "org.springframework.boot:spring-boot-autoconfigure"
-    api "org.springframework.boot:spring-boot-starter-web"
-    api "org.apache.velocity:velocity-engine-core:2.5"
-    api "org.apache.velocity:spring-velocity-support:2.5"
+    api "org.springframework.boot:spring-boot-webmvc"
+    api "org.apache.velocity:spring-velocity-support"
+    api "org.apache.velocity:velocity-engine-core"
+    compileOnly "jakarta.servlet:jakarta.servlet-api"
     annotationProcessor "org.springframework.boot:spring-boot-autoconfigure-processor"
     annotationProcessor "org.springframework.boot:spring-boot-configuration-processor"
 }

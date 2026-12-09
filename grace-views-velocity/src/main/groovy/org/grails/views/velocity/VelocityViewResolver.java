@@ -29,7 +29,7 @@ import org.springframework.web.servlet.view.AbstractTemplateViewResolver;
  * a non-null View object if the template was actually found.
  *
  * @author Juergen Hoeller
- * @since 13.12.2003
+ * @since 8.0.0
  * @see #setViewClass
  * @see #setPrefix
  * @see #setSuffix

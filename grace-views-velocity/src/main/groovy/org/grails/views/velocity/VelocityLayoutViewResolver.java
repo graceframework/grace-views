@@ -24,7 +24,7 @@ import org.springframework.web.servlet.view.AbstractUrlBasedView;
  * <p>See VelocityViewResolver's javadoc for general usage info.
  *
  * @author Juergen Hoeller
- * @since 1.2.7
+ * @since 8.0.0
  * @see VelocityViewResolver
  * @see VelocityLayoutView
  * @see #setLayoutUrl

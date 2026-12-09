@@ -14,6 +14,8 @@ dependencies {
         api("com.github.jknack:handlebars-springmvc:4.6.0")
         api("io.pebbletemplates:pebble:4.2.0")
         api("io.pebbletemplates:pebble-spring-boot-starter:4.2.0")
+        api "org.apache.velocity:velocity-engine-core:2.5"
+        api "org.apache.velocity:spring-velocity-support:2.5"
 
         parent.moduleProjects.sort { "$it.name" }.each {
             api it

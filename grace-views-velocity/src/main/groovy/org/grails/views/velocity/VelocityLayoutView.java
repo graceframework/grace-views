@@ -44,7 +44,7 @@ import org.apache.velocity.exception.ResourceNotFoundException;
  *
  * @author Darren Davison
  * @author Juergen Hoeller
- * @since 1.2
+ * @since 8.0.0
  * @see #setLayoutUrl
  * @see #setLayoutKey
  * @see #setScreenContentKey

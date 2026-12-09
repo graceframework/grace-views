@@ -35,8 +35,8 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplicat
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication.Type;
 import org.springframework.boot.autoconfigure.template.TemplateLocation;
 import org.springframework.boot.autoconfigure.web.ConditionalOnEnabledResourceChain;
-import org.springframework.boot.autoconfigure.web.servlet.WebMvcAutoConfiguration;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
+import org.springframework.boot.webmvc.autoconfigure.WebMvcAutoConfiguration;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -51,7 +51,7 @@ import grails.util.Environment;
  *
  * @author Andy Wilkinson
  * @author Brian Clozel
- * @since 1.1.0
+ * @since 8.0.0
  */
 @AutoConfiguration(after = WebMvcAutoConfiguration.class)
 @ConditionalOnClass({ VelocityEngine.class, VelocityEngineFactory.class })

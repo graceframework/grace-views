@@ -62,6 +62,7 @@ import org.springframework.web.servlet.view.AbstractTemplateView;
  * @author Rod Johnson
  * @author Juergen Hoeller
  * @author Dave Syer
+ * @since 8.0.0
  * @see VelocityConfig
  * @see VelocityConfigurer
  * @see #setUrl

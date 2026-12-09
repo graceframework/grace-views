@@ -27,7 +27,7 @@ import org.springframework.boot.autoconfigure.template.TemplateAvailabilityProvi
  * Velocity view templates.
  *
  * @author Andy Wilkinson
- * @since 1.1.0
+ * @since 8.0.0
  */
 public class VelocityTemplateAvailabilityProvider
         extends PathBasedTemplateAvailabilityProvider {
