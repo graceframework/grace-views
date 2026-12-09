@@ -35,3 +35,4 @@ org.grails.views.markup.test
 org.grails.views.mustache
 org.grails.views.pebble
 org.grails.views.thymeleaf
+org.grails.views.velocity
