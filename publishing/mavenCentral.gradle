@@ -2,27 +2,6 @@ ext."signing.keyId" = rootProject.hasProperty("signing.keyId") ? rootProject.get
 ext."signing.password" = rootProject.hasProperty("signing.password") ? rootProject.getProperty('signing.password') : System.getenv('SIGNING_PASSPHRASE')
 ext."signing.secretKeyRingFile" = rootProject.hasProperty("signing.secretKeyRingFile") ? rootProject.getProperty('signing.secretKeyRingFile') : "${System.properties['user.home']}${File.separator}.gnupg${File.separator}secring.gpg"
 
-ext.pomInfo = {
-    delegate.url 'https://github.com/graceframework/grace-views'
-    delegate.licenses {
-        delegate.license {
-            delegate.name 'The Apache Software License, Version 2.0'
-            delegate.url 'https://www.apache.org/licenses/LICENSE-2.0.txt'
-        }
-    }
-    delegate.scm {
-        delegate.url 'https://github.com/graceframework/grace-views'
-        delegate.connection 'scm:git:git://github.com/graceframework/grace-views.git'
-        delegate.developerConnection 'scm:git:ssh://github.com:graceframework/grace-views.git'
-    }
-    delegate.developers {
-        delegate.developer {
-            delegate.id 'rainboyan'
-            delegate.name 'Michael Yan'
-            delegate.email 'rain@rainboyan.com'
-        }
-    }
-}
 
 publishing {
     publications {
@@ -44,10 +23,28 @@ publishing {
             pom {
                 name = projectName
                 description = "Grace Views : $projectName"
+                url = 'https://github.com/graceframework/grace-views'
 
-                withXml {
-                    def pomNode = asNode()
-                    pomNode.children().last() + pomInfo
+                licenses {
+                    license {
+                        name = 'The Apache Software License, Version 2.0'
+                        url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'
+                        distribution = 'repo'
+                    }
+                }
+
+                scm {
+                    url = 'https://github.com/graceframework/grace-views'
+                    connection = 'scm:git:git://github.com/graceframework/grace-views.git'
+                    developerConnection = 'scm:git:ssh://git@github.com/graceframework/grace-views.git'
+                }
+
+                developers {
+                    developer {
+                        id = 'rainboyan'
+                        name = 'Michael Yan'
+                        email = 'rain@rainboyan.com'
+                    }
                 }
             }
         }

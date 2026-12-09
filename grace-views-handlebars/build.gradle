@@ -3,8 +3,8 @@ dependencies {
         exclude group: 'org.graceframework.data', module: 'grace-datastore-core'
     }
 
-    api "com.github.jknack:handlebars:4.6.0"
-    api "com.github.jknack:handlebars-springmvc:4.6.0"
+    api "com.github.jknack:handlebars"
+    api "com.github.jknack:handlebars-springmvc"
     api "org.springframework.boot:spring-boot-autoconfigure"
     annotationProcessor "org.springframework.boot:spring-boot-autoconfigure-processor"
     annotationProcessor "org.springframework.boot:spring-boot-configuration-processor"

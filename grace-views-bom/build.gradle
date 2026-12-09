@@ -1,0 +1,63 @@
+plugins {
+    id 'java-platform'
+    id 'maven-publish'
+    id 'signing'
+}
+
+javaPlatform {
+    allowDependencies()
+}
+
+dependencies {
+    constraints {
+        api("com.github.jknack:handlebars:4.6.0")
+        api("com.github.jknack:handlebars-springmvc:4.6.0")
+        api("io.pebbletemplates:pebble:4.2.0")
+        api("io.pebbletemplates:pebble-spring-boot-starter:4.2.0")
+
+        parent.moduleProjects.sort { "$it.name" }.each {
+            api it
+        }
+    }
+}
+
+publishing {
+    publications {
+        maven(MavenPublication) {
+            from components.javaPlatform
+
+            pom {
+                name = 'Grace Views BOM'
+                description = 'Grace Views (Bill of Materials)'
+                url = 'https://github.com/graceframework/grace-views'
+
+                licenses {
+                    license {
+                        name = 'The Apache Software License, Version 2.0'
+                        url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'
+                        distribution = 'repo'
+                    }
+                }
+
+                scm {
+                    url = 'https://github.com/graceframework/grace-views'
+                    connection = 'scm:git:git://github.com/graceframework/grace-views.git'
+                    developerConnection = 'scm:git:ssh://git@github.com/graceframework/grace-views.git'
+                }
+
+                developers {
+                    developer {
+                        id = 'rainboyan'
+                        name = 'Michael Yan'
+                        email = 'rain@rainboyan.com'
+                    }
+                }
+            }
+        }
+    }
+}
+
+signing {
+    required = isReleaseVersion && gradle.taskGraph.hasTask("publish")
+    sign publishing.publications.maven
+}

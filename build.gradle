@@ -26,6 +26,7 @@ buildscript {
 ext {
     isReleaseVersion = !project.projectVersion.endsWith('-SNAPSHOT')
     graceVersion = project.graceVersion
+	moduleProjects = subprojects.findAll { it.name.startsWith("grace-views-") && it.name != "grace-views-bom" }
 }
 
 group = "org.graceframework.views"
@@ -47,7 +48,7 @@ nexusPublishing {
     }
 }
 
-subprojects { project->
+subprojects { project ->
     group = "org.graceframework.views"
     version = project.projectVersion
 
@@ -68,7 +69,7 @@ subprojects { project->
         }
     }
 
-    if (project.name.endsWith('docs')) {
+    if (project.name == 'grace-views-bom' || project.name.endsWith('docs')) {
         return
     }
 
@@ -146,4 +147,18 @@ subprojects { project->
         options.compilerArgs << '-parameters'
     }
 
+}
+
+configure(allprojects - project(":grace-views-bom")) {
+    configurations {
+        dependencyManagement {
+            canBeConsumed = false
+            canBeResolved = false
+            visible = false
+        }
+        matching { it.name.endsWith("Classpath") }.all { it.extendsFrom(dependencyManagement) }
+    }
+    dependencies {
+        dependencyManagement(enforcedPlatform(dependencies.project(path: ":grace-views-bom")))
+    }
 }
