@@ -10,5 +10,6 @@ include(
     "grace-views-mustache",
     "grace-views-templates",
     "grace-views-test",
-    "grace-views-thymeleaf"
+    "grace-views-thymeleaf",
+    "grace-views-velocity"
 )
