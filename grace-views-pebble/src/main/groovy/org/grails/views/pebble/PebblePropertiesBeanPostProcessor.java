@@ -15,10 +15,13 @@
  */
 package org.grails.views.pebble;
 
+import java.io.File;
+
 import io.pebbletemplates.boot.autoconfigure.PebbleProperties;
 import org.springframework.beans.BeansException;
 import org.springframework.beans.factory.config.BeanPostProcessor;
 
+import grails.util.BuildSettings;
 import grails.util.Environment;
 
 /**
@@ -34,7 +37,10 @@ public class PebblePropertiesBeanPostProcessor implements BeanPostProcessor {
     @Override
     public Object postProcessAfterInitialization(Object bean, String beanName) throws BeansException {
         if (bean instanceof PebbleProperties properties) {
-            if (!Environment.isDevelopmentMode()) {
+            if (Environment.isDevelopmentMode()) {
+                properties.setPrefix(new File(BuildSettings.GRAILS_APP_DIR, "views").getAbsolutePath());
+            }
+            else {
                 properties.setPrefix(DEFAULT_PREFIX);
             }
         }

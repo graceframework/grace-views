@@ -18,21 +18,22 @@ package org.grails.views.pebble;
 import java.io.File;
 
 import io.pebbletemplates.boot.autoconfigure.PebbleAutoConfiguration;
-import io.pebbletemplates.boot.autoconfigure.PebbleProperties;
 import io.pebbletemplates.pebble.PebbleEngine;
-import io.pebbletemplates.pebble.loader.ClasspathLoader;
 import io.pebbletemplates.pebble.loader.FileLoader;
 import io.pebbletemplates.pebble.loader.Loader;
 import io.pebbletemplates.spring.servlet.PebbleViewResolver;
 import org.springframework.boot.autoconfigure.AutoConfiguration;
+import org.springframework.boot.autoconfigure.AutoConfigureBefore;
 import org.springframework.boot.autoconfigure.EnableAutoConfiguration;
-import org.springframework.boot.autoconfigure.condition.ConditionalOnBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnClass;
-import org.springframework.boot.autoconfigure.condition.ConditionalOnMissingBean;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplication.Type;
-import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Condition;
+import org.springframework.context.annotation.ConditionContext;
+import org.springframework.context.annotation.Conditional;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.core.type.AnnotatedTypeMetadata;
 
 import grails.util.BuildSettings;
 import grails.util.Environment;
@@ -43,29 +44,21 @@ import grails.util.Environment;
  * @author Michael Yan
  * @since 8.0.0
  */
-@AutoConfiguration(before = PebbleAutoConfiguration.class)
+@AutoConfiguration
 @ConditionalOnWebApplication(type = Type.SERVLET)
 @ConditionalOnClass({ PebbleEngine.class, PebbleViewResolver.class })
-@EnableConfigurationProperties(PebbleProperties.class)
+@AutoConfigureBefore(PebbleAutoConfiguration.class)
 public class PebbleViewAutoConfiguration {
 
-    public static final String DEFAULT_PREFIX = "views/";
+    @Configuration(proxyBeanMethods = false)
+    @Conditional(DevelopmentModeCondition.class)
+    public class PebbleConfiguration {
 
-    @Bean
-    @ConditionalOnMissingBean(name = "pebbleLoader")
-    public Loader<?> pebbleLoader(PebbleProperties properties) {
-        Loader<?> pebbleLoader;
-        if (Environment.isDevelopmentMode()) {
-            pebbleLoader = new FileLoader(new File(BuildSettings.GRAILS_APP_DIR, "views").getPath());
+        @Bean
+        public Loader<?> pebbleLoader() {
+            return new FileLoader(new File(BuildSettings.GRAILS_APP_DIR, "views").getAbsolutePath());
         }
-        else {
-            pebbleLoader = new ClasspathLoader();
-            pebbleLoader.setCharset(properties.getCharsetName());
-            // classpath loader does not like leading slashes in resource paths
-            pebbleLoader.setPrefix(DEFAULT_PREFIX);
-            pebbleLoader.setSuffix(properties.getSuffix());
-        }
-        return pebbleLoader;
+
     }
 
     @Bean
@@ -74,9 +67,17 @@ public class PebbleViewAutoConfiguration {
     }
 
     @Bean
-    @ConditionalOnBean(PebbleProperties.class)
     public static PebblePropertiesBeanPostProcessor pebblePropertiesBeanPostProcessor() {
         return new PebblePropertiesBeanPostProcessor();
+    }
+
+    static class DevelopmentModeCondition implements Condition {
+
+        @Override
+        public boolean matches(ConditionContext context, AnnotatedTypeMetadata metadata) {
+            return Environment.isDevelopmentMode();
+        }
+
     }
 
 }
