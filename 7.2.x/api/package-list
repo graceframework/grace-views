@@ -33,3 +33,4 @@ org.grails.views.markup.renderer
 org.grails.views.markup.test
 org.grails.views.mustache
 org.grails.views.thymeleaf
+org.grails.views.velocity
