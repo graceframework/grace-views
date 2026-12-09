@@ -99,6 +99,7 @@ subprojects { project ->
     dependencyManagement {
         imports {
             mavenBom "org.graceframework:grace-bom:$graceVersion"
+            mavenBom "org.springframework.boot:spring-boot-dependencies:$springBootVersion"
         }
         applyMavenExclusions false
         generatedPomCustomization {
