@@ -83,19 +83,6 @@ subprojects { project ->
     apply plugin: "io.spring.dependency-management"
     apply from: '../publishing/mavenCentral.gradle'
 
-    configurations.all {
-        resolutionStrategy {
-            dependencySubstitution.all { DependencySubstitution dependency ->
-                if (dependency.requested instanceof ModuleComponentSelector && dependency.requested.group == "org.graceframework") {
-                    def targetProject = findProject(":${dependency.requested.module}")
-                    if (targetProject != null) {
-                        dependency.useTarget targetProject
-                    }
-                }
-            }
-        }
-    }
-
     dependencyManagement {
         imports {
             mavenBom "org.graceframework:grace-bom:$graceVersion"
@@ -111,7 +98,29 @@ subprojects { project ->
         }
     }
 
+    configurations.configureEach {
+        resolutionStrategy {
+            dependencySubstitution.all { DependencySubstitution dependency ->
+                if (dependency.requested instanceof ModuleComponentSelector && dependency.requested.group.startsWith("org.graceframework")) {
+                    def targetProject = findProject(":${dependency.requested.module}")
+                    if (targetProject != null) {
+                        dependency.useTarget targetProject
+                    }
+                }
+            }
+        }
+    }
+    configurations {
+        dependencyManagement {
+            canBeConsumed = false
+            canBeResolved = false
+            visible = false
+        }
+        matching { it.name.endsWith("Classpath") }.all { it.extendsFrom(dependencyManagement) }
+    }
+
     dependencies {
+        dependencyManagement(enforcedPlatform(dependencies.project(path: ":grace-views-bom")))
         testImplementation "org.apache.groovy:groovy-test-junit5"
         testImplementation "org.junit.jupiter:junit-jupiter-api"
         testImplementation "org.junit.platform:junit-platform-engine"
@@ -152,18 +161,4 @@ subprojects { project ->
         options.compilerArgs << '-parameters'
     }
 
-}
-
-configure(allprojects - project(":grace-views-bom")) {
-    configurations {
-        dependencyManagement {
-            canBeConsumed = false
-            canBeResolved = false
-            visible = false
-        }
-        matching { it.name.endsWith("Classpath") }.all { it.extendsFrom(dependencyManagement) }
-    }
-    dependencies {
-        dependencyManagement(enforcedPlatform(dependencies.project(path: ":grace-views-bom")))
-    }
 }
