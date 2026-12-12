@@ -101,6 +101,10 @@ subprojects { project ->
             mavenBom "org.graceframework:grace-bom:$graceVersion"
             mavenBom "org.springframework.boot:spring-boot-dependencies:$springBootVersion"
         }
+        dependencies {
+            dependency "io.pebbletemplates:pebble:4.2.1"
+            dependency "io.pebbletemplates:pebble-spring-boot-starter:4.2.1"
+        }
         applyMavenExclusions false
         generatedPomCustomization {
             enabled = false
