@@ -14,8 +14,8 @@ javaPlatform {
 
 dependencies {
     constraints {
-        api("com.github.jknack:handlebars:4.6.0")
-        api("com.github.jknack:handlebars-springmvc:4.6.0")
+        api("com.github.jknack:handlebars:4.6.1")
+        api("com.github.jknack:handlebars-springmvc:4.6.1")
         api("io.pebbletemplates:pebble:4.2.1")
         api("io.pebbletemplates:pebble-spring-boot-starter:4.2.1")
         api "org.apache.velocity:velocity-engine-core:2.5"

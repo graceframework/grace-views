@@ -89,6 +89,8 @@ subprojects { project ->
             mavenBom "org.springframework.boot:spring-boot-dependencies:$springBootVersion"
         }
         dependencies {
+            dependency "com.github.jknack:handlebars:4.6.1"
+            dependency "com.github.jknack:handlebars-springmvc:4.6.1"
             dependency "io.pebbletemplates:pebble:4.2.1"
             dependency "io.pebbletemplates:pebble-spring-boot-starter:4.2.1"
         }
