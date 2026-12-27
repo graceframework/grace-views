@@ -109,6 +109,9 @@ subprojects { project->
         imports {
             mavenBom "org.graceframework:grace-bom:$graceVersion"
         }
+        dependencies {
+            dependency "org.apache.groovy:groovy:$groovyVersion"
+        }
         applyMavenExclusions false
         generatedPomCustomization {
             enabled = false
